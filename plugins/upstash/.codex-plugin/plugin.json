@@ -1,0 +1,46 @@
+{
+  "name": "upstash",
+  "version": "1.0.0",
+  "description": "Skills for building with Upstash SDKs.",
+  "author": {
+    "name": "Upstash",
+    "email": "support@upstash.com",
+    "url": "https://upstash.com"
+  },
+  "homepage": "https://upstash.com",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "upstash",
+    "redis",
+    "qstash",
+    "vector",
+    "workflow",
+    "search",
+    "serverless"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Upstash",
+    "shortDescription": "Serverless data: Redis, Vector, QStash, Workflow, Search, Box",
+    "longDescription": "Bundled skills for the Upstash TypeScript SDKs — caching, rate limiting, vector search, full-text search, messaging/scheduling, durable workflows, and sandboxed containers.",
+    "developerName": "Upstash",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://upstash.com",
+    "privacyPolicyURL": "https://upstash.com/trust/privacy.pdf",
+    "termsOfServiceURL": "https://upstash.com/trust/terms.pdf",
+    "brandColor": "#00E9A3",
+    "defaultPrompt": [
+      "Use Upstash Redis to add caching to my serverless app.",
+      "Set up an Upstash QStash schedule to call my endpoint every hour.",
+      "Add vector search to my app with Upstash Vector."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}
