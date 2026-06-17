@@ -19,6 +19,8 @@ accurate, up-to-date guidance for the Upstash TypeScript/JavaScript SDKs.
 | `upstash-search-js` | Full-text search quick starts, core concepts, and TypeScript SDK usage. |
 | `upstash-ratelimit-js` | Rate limiting with the Upstash Redis Ratelimit SDK — setup, algorithms, and traffic protection. |
 | `upstash-box-js` | Sandboxed cloud containers with AI agents, shell, filesystem, and git. |
+| `upstash-redis-start` | Provision a zero-config, no-signup Upstash Redis database for scratch agent memory in a single request. |
+| `upstash-cli` | Drive the Upstash CLI against the Developer API — manage databases, indexes, QStash, backups, and teams with JSON output. |
 
 ## Example asks
 

@@ -25,7 +25,7 @@
     "shortDescription": "Serverless data: Redis, Vector, QStash, Workflow, Search, Box",
     "longDescription": "Bundled skills for the Upstash TypeScript SDKs — caching, rate limiting, vector search, full-text search, messaging/scheduling, durable workflows, and sandboxed containers.",
     "developerName": "Upstash",
-    "category": "Productivity",
+    "category": "Developer Tools",
     "capabilities": [
       "Read",
       "Write"
